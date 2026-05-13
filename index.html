@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Четыре Лапы — Главная</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="../shared.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container">
+        <div class="header-top">
+            <div class="logo">
+                <a href="../index/index.html" style="text-decoration: none;">
+                    <h1>Четыре Лапы <i class="fas fa-paw"></i> 🏅</h1>
+                </a>
+                <span>всё для счастливых питомцев</span>
+            </div>
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="globalSearch" placeholder="Поиск по товарам...">
+            </div>
+            <div class="header-icons">
+                <a href="../favorites/favorites.html" class="icon-link">
+                    <i class="far fa-heart"></i>
+                    <span id="favoritesCount" class="badge">0</span>
+                </a>
+                <a href="#" id="profileBtn" class="profile-link">
+                    <i class="far fa-user"></i>
+                </a>
+                <a href="#" id="cartIcon" class="icon-link">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span id="cartCount" class="badge">0</span>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="nav-links">
+        <div class="container">
+<ul class="nav-menu">
+    <li><a href="../index/index.html">Главная</a></li>
+    <li><a href="../catalog/catalog.html">Каталог</a></li>
+    <li><a href="../favorites/favorites.html">Избранное</a></li>
+    <li><a href="../contacts/contacts.html">Контакты</a></li>
+    <li><a href="../pet-services/pet-services.html">Пет-сервисы</a></li>
+</ul>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+    <div class="hero">
+        <div class="hero-text">
+            <h2>🐾 Играйте и получайте призы!</h2>
+            <p>В мобильном приложении «Четыре Лапы» — копите Пет-ковины и выигрывайте скидки до 50%</p>
+            <button class="hero-btn" id="appBtn">Скачать приложение <i class="fas fa-arrow-right"></i></button>
+        </div>
+        <div class="hero-badge">
+            <i class="fas fa-gamepad"></i> ЗАЩИТИ ПУШИСТИКА → game.4lappy.ru
+        </div>
+    </div>
+
+    <div class="section-title">
+        <span>🔥 Горячие акции</span>
+        <a href="../catalog/catalog.html">Все акции →</a>
+    </div>
+    <div class="offer-grid">
+        <div class="offer-card">
+            <div class="discount">-30%</div>
+            <h4>Космические скидки</h4>
+            <p>с 6 по 12 апреля</p>
+            <div class="tag">ИДЁМ РУЛЯТЬ!</div>
+            <button class="offer-btn" data-offer="cosmic">За покупками →</button>
+        </div>
+        <div class="offer-card">
+            <div class="discount">-35%</div>
+            <h4>Защита от паразитов</h4>
+            <p>+ двойные Пет-ковины</p>
+            <div class="tag">До конца месяца</div>
+            <button class="offer-btn" data-offer="parasite">Выбрать средство →</button>
+        </div>
+        <div class="offer-card">
+            <i class="fas fa-gift" style="font-size: 42px; color:#2b6e4f;"></i>
+            <h4>Подарочные карты</h4>
+            <p>От 500 до 5000 ₽</p>
+            <div class="tag">Новинка!</div>
+            <button class="offer-btn" data-offer="gift">Купить карту →</button>
+        </div>
+    </div>
+
+<div class="section-title">
+    <span>⭐ Хиты продаж</span>
+    <a href="../catalog/catalog.html">Смотреть все →</a>
+</div>
+<div class="products-grid" id="hitsGrid"></div>  <!-- ЭТОТ КОНТЕЙНЕР ДОЛЖЕН БЫТЬ -->
+
+    <div class="features">
+        <div class="feature-item">
+            <i class="fas fa-truck-fast"></i>
+            <h4>Бесплатная доставка</h4>
+            <p>от 1500 ₽ по Москве</p>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-shield-alt"></i>
+            <h4>Гарантия качества</h4>
+            <p>Все товары сертифицированы</p>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-paw"></i>
+            <h4>Программа лояльности</h4>
+            <p>Копите Пет-ковины</p>
+        </div>
+        <div class="feature-item">
+            <i class="fas fa-clock"></i>
+            <h4>Быстрая доставка</h4>
+            <p>За 2 часа по городу</p>
+        </div>
+    </div>
+
+    <div class="subscribe-box">
+        <div>
+            <h3>🐶 Подпишись на «Хвост-Новости»</h3>
+            <p>Советы ветеринаров, скидки и розыгрыши кормов</p>
+        </div>
+        <div class="subscribe-form">
+            <input type="email" id="subscribeEmail" placeholder="Ваш e-mail">
+            <button id="subscribeBtn">Подписаться</button>
+        </div>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Четыре Лапы</h4>
+                <ul>
+                    <li><a href="#">О компании</a></li>
+                    <li><a href="../contacts/contacts.html">Магазины</a></li>
+                    <li><a href="#">Вакансии</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Помощь</h4>
+                <ul>
+                    <li><a href="#">Доставка и оплата</a></li>
+                    <li><a href="#">Возврат</a></li>
+                    <li><a href="#">Частые вопросы</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <ul>
+                    <li><i class="fas fa-phone-alt"></i> 8 800 555 35 35</li>
+                    <li><i class="fas fa-envelope"></i> help@4lapy.ru</li>
+                    <li><i class="fab fa-instagram"></i> @chetyre_lapy</li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">© 2025 Четыре Лапы — забота о каждом хвостике</div>
+    </div>
+</footer>
+
+<script src="../shared.js"></script>
+<script src="index.js"></script>
+</body>
+</html>

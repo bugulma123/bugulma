@@ -1,0 +1,356 @@
+.hero {
+    background: linear-gradient(105deg, #eef4ed 0%, #d9e6db 100%);
+    border-radius: 32px;
+    margin: 30px 0;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.hero-text h2 {
+    font-size: 36px;
+    color: #1f3e2c;
+}
+
+.hero-text p {
+    margin: 15px 0;
+    color: #2d4a3b;
+}
+
+.hero-btn {
+    background: #2b6e4f;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 40px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.hero-btn:hover {
+    background: #1f5a41;
+    transform: translateY(-2px);
+}
+
+.hero-badge {
+    background: rgba(255,255,240,0.8);
+    border-radius: 50px;
+    padding: 12px 20px;
+    font-weight: 600;
+    backdrop-filter: blur(4px);
+}
+
+.section-title {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 40px 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.section-title a {
+    font-size: 14px;
+    font-weight: 500;
+    color: #2b6e4f;
+    text-decoration: none;
+}
+
+.offer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.offer-card {
+    background: white;
+    border-radius: 24px;
+    padding: 28px 24px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.2s;
+}
+
+.offer-card:hover {
+    transform: translateY(-4px);
+}
+
+.discount {
+    font-size: 42px;
+    font-weight: 800;
+    color: #c2410c;
+}
+
+.tag {
+    background: #fef9e3;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 13px;
+    display: inline-block;
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+.offer-btn {
+    background: #2b6e4f;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 40px;
+    margin-top: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.offer-btn:hover {
+    background: #1f5a41;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+    margin: 50px 0;
+    text-align: center;
+}
+
+.feature-item i {
+    font-size: 42px;
+    color: #2b6e4f;
+    margin-bottom: 12px;
+}
+
+.feature-item h4 {
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.feature-item p {
+    color: #5b6e8c;
+    font-size: 14px;
+}
+
+.subscribe-box {
+    background: #2b6e4f;
+    border-radius: 32px;
+    padding: 36px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.subscribe-box h3 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.subscribe-form {
+    display: flex;
+    gap: 12px;
+}
+
+.subscribe-form input {
+    padding: 14px 24px;
+    border-radius: 50px;
+    border: none;
+    width: 280px;
+    outline: none;
+    font-size: 15px;
+}
+
+.subscribe-form button {
+    background: #f4a261;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.subscribe-form button:hover {
+    background: #e76f1f;
+    color: white;
+}
+
+/* Стили для карточек товаров */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 24px;
+    margin-bottom: 48px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 20px;
+    padding: 16px;
+    position: relative;
+    transition: transform 0.2s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.product-img {
+    background: #f8fafc;
+    border-radius: 16px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-img-real {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-img-real {
+    transform: scale(1.05);
+}
+
+.product-badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    background: #ffedd5;
+    color: #b45309;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 30px;
+    z-index: 1;
+}
+
+.product-title {
+    font-weight: 700;
+    font-size: 16px;
+    margin: 12px 0 6px;
+}
+
+.product-desc {
+    font-size: 13px;
+    color: #5b6e8c;
+}
+
+.price-row {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0;
+    align-items: baseline;
+}
+
+.price-current {
+    font-size: 20px;
+    font-weight: 800;
+    color: #2b6e4f;
+}
+
+.price-old {
+    font-size: 14px;
+    text-decoration: line-through;
+    color: #94a3b8;
+}
+
+.btn-cart, .btn-fav {
+    background: #eef2f0;
+    border: none;
+    padding: 10px;
+    border-radius: 40px;
+    margin-top: 8px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.btn-cart:hover {
+    background: #2b6e4f;
+    color: white;
+}
+
+.btn-fav:hover {
+    background: #fed7d7;
+}
+
+.btn-fav.active {
+    background: #fed7d7;
+    color: #e53e3e;
+}
+
+/* Кнопка загрузки фото */
+.upload-image-btn {
+    position: absolute;
+    bottom: 8px;
+    right: 8px;
+    background: rgba(43, 110, 79, 0.9);
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    opacity: 0;
+    z-index: 10;
+}
+
+.product-card:hover .upload-image-btn {
+    opacity: 1;
+}
+
+.upload-image-btn:hover {
+    background: #2b6e4f;
+    transform: scale(1.1);
+}
+
+/* Адаптация для мобильных */
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    .hero-text h2 {
+        font-size: 28px;
+    }
+    .subscribe-form {
+        flex-direction: column;
+        width: 100%;
+    }
+    .subscribe-form input {
+        width: 100%;
+    }
+    .section-title {
+        flex-direction: column;
+    }
+    .product-img {
+        height: 120px;
+    }
+    .upload-image-btn {
+        width: 28px;
+        height: 28px;
+        font-size: 12px;
+    }
+}
